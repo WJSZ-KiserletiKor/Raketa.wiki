@@ -1,0 +1,1 @@
+Ez itt az első kiskör github wiki
